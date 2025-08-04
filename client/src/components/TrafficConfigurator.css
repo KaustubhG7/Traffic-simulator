@@ -1,0 +1,26 @@
+.traffic-config {
+  background: #fefefe;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.traffic-config .inputs {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.traffic-config label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+}
+
+.traffic-config input {
+  margin-top: 0.25rem;
+  padding: 0.3rem;
+  width: 60px;
+}
